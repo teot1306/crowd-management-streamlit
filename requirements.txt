@@ -1,4 +1,5 @@
 streamlit
-numpy
+firebase-admin
 pandas
-matplotlib
+folium
+streamlit-folium
