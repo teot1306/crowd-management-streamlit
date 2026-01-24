@@ -1,0 +1,1 @@
+"databaseURL" "https://https://crowd-sense-cdd85-default-rtdb.firebaseio.com/.firebaseio.com/"
